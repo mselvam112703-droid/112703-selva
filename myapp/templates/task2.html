@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/task2.css' %}">
+</head>
+<body>
+    <h1>WELCOME</h1>
+    
+    <label>USER NAME:</label>
+<input type="text" placeholder="enter your name"><br><br>
+<label>PASSWORD:</label>
+<input type="password" required ><br><br>
+<label>email:</label>
+<input type="email"required><br><br>
+<label>AGE :</label>
+<input type="number" required><br><br>
+<label for="DOB"></label>
+<input type="date" required><br><br>
+</label>GENDER:</label>
+<input type="radio" name="gender">
+<label>men</label>
+<input type="radio" name="gendr">
+<label>women</label>
+<input type="SUBMIT" value="REGISTER">
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet, iusto totam. Quibusdam tenetur mollitia totam quisquam molestias. Commodi eveniet neque non, tenetur labore quaerat hic expedita sequi repellendus quibusdam laboriosam.</p>
+
+<h4>END</h4>
+ {{a}}
+
+ {% for i in 'baan' %}
+     {{i}}
+ {% endfor %}
+
+ {% if True %}
+     <h1>hello</h1>
+ {% endif %}
+
+ <img src="{% static 'assert/b.jpg'%}" alt="">
+ <div>
+ <h1>WELCOME TO PAGE</h>
+ </div>
+ 
+ <img src="{% static 'assert/c.jpg'%}" alt="">
+
+</body>
+</html>

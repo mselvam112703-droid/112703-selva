@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <style>
+        table,th,td{
+            border: 1px solid;
+            padding: 10px;
+        }
+    </style>
+    {% for product in products %}
+    <table>
+        <tr>
+            <th>name</th>
+            <th>age</th>
+            <th>date</th>
+            <th>mssg</th>
+
+            <th>update</th>
+            <th>delete</th>
+
+        </tr>
+        <tr> <td>{{product.name}}</td>
+            <td>{{product.age}}</td>
+            <td>{{product.date}}</td>
+            <td>{{product.message}}</td>
+
+            <td><a href="{% url 'delete' product.id %}"> <button> delete </button></a></td>
+                <td><a href="{% url 'update' product.id %}"> <button> update </button></a></td>  
+        </tr>
+    </table>
+    {% endfor %}
+
+</body>
+</html>
